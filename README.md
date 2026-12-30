@@ -12,5 +12,11 @@ Live demo: https://shoppingcartii.netlify.app
 ## Run
 Open `index.html` in a browser.
 
+## Screenshots
+
+**Shopping cart page**
+
+![Shopping cart page](screenshots/home.png)
+
 ## Author
 Nhlanhlayethu Mazibuko
